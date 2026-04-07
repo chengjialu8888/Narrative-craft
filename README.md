@@ -8,6 +8,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-blueviolet.svg)](#claude-code)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-compatible-00FFCE.svg)](#openclaw)
+[![Mira](https://img.shields.io/badge/Mira-compatible-blue.svg)](#mira)
 
 [English](#english) · [中文](#中文)
 
@@ -76,6 +79,114 @@ Like wave-particle duality in quantum physics, every startup has two fundamental
 
 ---
 
+## Platform Compatibility / 平台兼容性
+
+Narrative Craft uses the open **SKILL.md** standard and is compatible with multiple AI agent platforms. Choose the one you use:
+
+<a name="claude-code"></a>
+
+### Claude Code
+
+Claude Code natively supports SKILL.md skills. Two scopes available:
+
+**User scope** (available in all your projects):
+
+```bash
+# Clone into your personal skills directory
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.claude/skills/narrative-craft
+```
+
+**Project scope** (shared with your team via git):
+
+```bash
+# Clone into your project's skills directory
+git clone https://github.com/chengjialu8888/Narrative-craft.git .claude/skills/narrative-craft
+```
+
+Claude Code auto-detects the `SKILL.md` file on startup. No further configuration needed.
+
+**Verify installation:**
+Simply ask Claude Code a trigger phrase like _"帮我想想怎么跟投资人讲我的项目"_ or _"Help me build a narrative for my startup"_ — the skill will activate automatically.
+
+<a name="openclaw"></a>
+
+### OpenClaw
+
+OpenClaw supports the AgentSkills-compatible SKILL.md format. Multiple installation methods:
+
+**Method 1 — Direct install to workspace:**
+
+```bash
+# Clone into your workspace skills directory
+git clone https://github.com/chengjialu8888/Narrative-craft.git skills/narrative-craft
+```
+
+**Method 2 — Install to shared skills (all agents):**
+
+```bash
+# Clone into managed skills directory
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.openclaw/skills/narrative-craft
+```
+
+**Method 3 — Personal agent skills (all workspaces):**
+
+```bash
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.agents/skills/narrative-craft
+```
+
+OpenClaw will pick up the skill on the next session. The skill watcher auto-refreshes if `skills.load.watch` is enabled in your `openclaw.json`.
+
+**Optional config** (`~/.openclaw/openclaw.json`):
+
+```json5
+{
+  skills: {
+    entries: {
+      "narrative-craft": {
+        enabled: true
+      }
+    }
+  }
+}
+```
+
+<a name="mira"></a>
+
+### Mira
+
+Mira is an enterprise AI assistant with built-in custom skill support. To add Narrative Craft:
+
+1. **Open Mira** (macOS app or web interface)
+2. **Go to Skills settings** — find the custom skills / user skills section
+3. **Create a new skill** — paste the full content of `SKILL.md` (including YAML frontmatter) into the skill editor
+4. **Save and activate** — the skill becomes available immediately in your conversations
+
+Alternatively, if you have access to the Mira skill directory on your system:
+
+```bash
+# Copy SKILL.md to your Mira user skills directory
+cp SKILL.md /path/to/mira/plugins/{env}/{user_id}/narrative-craft/SKILL.md
+```
+
+Once installed, trigger it by saying _"帮我构建创业叙事"_ or _"Help me build a fundraising narrative"_ in any Mira conversation.
+
+---
+
+### Platform Comparison / 平台对比
+
+| Feature | Claude Code | OpenClaw | Mira |
+|---------|------------|----------|------|
+| Install method | File copy to `~/.claude/skills/` | File copy or `openclaw skills install` | Skill editor UI or file copy |
+| Scope options | User / Project | Workspace / Shared / Personal Agent | Per-user |
+| Auto-detection | ✅ On startup | ✅ On session start (with watcher) | ✅ Immediate |
+| Web search (Phase 2) | ✅ Built-in | ✅ Built-in | ✅ Built-in |
+| Team sharing | Via `.claude/skills/` in git | Via workspace `skills/` in git | Via skill export/import |
+| Best for | Developers in terminal | Power users with multi-agent setups | Enterprise teams on Lark/Feishu |
+
+> **Note:** The core `SKILL.md` is identical across all platforms. The YAML frontmatter + Markdown format is an open standard — any AI agent that supports SKILL.md can run this skill.
+
+---
+
 <a name="中文"></a>
 
 ## 这是什么？
@@ -113,17 +224,45 @@ Narrative Craft 是一个 AI 技能，扮演你的**顶级创业叙事顾问**�
 
 ---
 
-## 安装与使用 / Installation
+## 平台安装指南
 
-### 方式一：直接使用 SKILL.md
+Narrative Craft 使用开放的 **SKILL.md** 标准，兼容多个 AI 智能体平台。
 
-将 `SKILL.md` 文件放入你的 AI 工具的 skill 目录中即可。
-
-### 方式二：从压缩包安装
+### Claude Code 安装
 
 ```bash
-tar -xzf narrative-craft-skill.tar.gz
+# 用户级（所有项目可用）
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.claude/skills/narrative-craft
+
+# 项目级（通过 git 与团队共享）
+git clone https://github.com/chengjialu8888/Narrative-craft.git .claude/skills/narrative-craft
 ```
+
+Claude Code 启动时自动检测 `SKILL.md`，无需额外配置。
+
+### OpenClaw 安装
+
+```bash
+# 工作区级（当前 agent 可用）
+git clone https://github.com/chengjialu8888/Narrative-craft.git skills/narrative-craft
+
+# 共享级（所有 agent 可用）
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.openclaw/skills/narrative-craft
+
+# 个人 agent 级（所有工作区可用）
+git clone https://github.com/chengjialu8888/Narrative-craft.git ~/.agents/skills/narrative-craft
+```
+
+下次会话时 OpenClaw 自动加载。开启 `skills.load.watch` 可实现热更新。
+
+### Mira 安装
+
+1. 打开 **Mira**（macOS 应用或网页端）
+2. 进入 **技能设置** → 自定义技能 / 用户技能
+3. **新建技能** → 粘贴 `SKILL.md` 全部内容（含 YAML frontmatter）
+4. **保存并激活** → 立即可在对话中使用
+
+---
 
 ### 触发方式 / How to Trigger
 
@@ -136,6 +275,8 @@ tar -xzf narrative-craft-skill.tar.gz
 | "帮我诊断一下我的 pitch" | "Diagnose my pitch deck narrative" |
 | "创业叙事方法论是什么" | "Teach me about startup narrative building" |
 | "这个方向适不适合融资" | "Is this direction suitable for VC funding?" |
+
+> 以上触发方式在 Claude Code、OpenClaw、Mira 三个平台均适用。
 
 ---
 
@@ -165,6 +306,7 @@ tar -xzf narrative-craft-skill.tar.gz
 - 新的叙事案例和 pattern
 - 更多赛道的"叙事语法"差异表（如 biotech、climate tech、fintech）
 - 非英语/中文市场的融资叙事特点（如欧洲、中东、东南亚）
+- 新平台的兼容性适配
 
 ---
 
@@ -179,5 +321,7 @@ MIT License — 自由使用、修改和分发。
 **Built for builders who need to become storytellers.**
 
 **为需要学会讲故事的 builder 而生。**
+
+**Works on Claude Code · OpenClaw · Mira**
 
 </div>
