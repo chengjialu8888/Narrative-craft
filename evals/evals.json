@@ -1,0 +1,23 @@
+{
+  "skill_name": "narrative-craft",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我在做一个AI代码审查工具，类似于自动帮开发者review PR，现在有一些早期客户了，ARR大概50万美金。我想去硅谷融一轮seed，美元基金，帮我想想怎么跟投资人讲这个故事。",
+      "expected_output": "应该先做VC-backed适配性判断，然后给出2-3个层次的叙事升级方案（从'AI代码审查工具'升级到更宏大的定位），结合近期AI coding赛道的融资案例（如Cursor、Codium等），评估叙事时效性，并用英文输出核心pitch。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这是我们现在跟投资人讲的故事，帮我看看有什么问题：'我们是一个Web3社交平台，用户可以通过token激励来创作内容。我们的优势是去中心化，用户拥有自己的数据。目前有5万注册用户，日活3000。我们计划下一步做NFT marketplace整合。'",
+      "expected_output": "应该给出叙事体检报告（四个维度评分），诊断出核心问题（叙事太窄、绑死在Web3社交+NFT上、backward compatibility差、缺乏宏大感），然后提供改写方案，比如升级到'Decentralized Creator Economy Infrastructure'这样的更高层级叙事。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我是一个技术背景的创业者，之前在Google做了5年ML engineer，现在想出来创业做AI方向但还没想好具体做什么。我就是觉得我技术很强但不太会讲故事，想了解一下创业叙事到底是怎么回事，有什么方法论吗？",
+      "expected_output": "应该走场景C教学路线，基于三条核心原则（性感宏伟+backward compatible、资本时效性、二级市场思维）结合真实案例讲解，风格像老炮聊天而非教科书。最后自然引导用户分享他的方向，过渡到场景A。",
+      "files": []
+    }
+  ]
+}

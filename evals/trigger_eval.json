@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "query": "我在做一个AI视频生成的方向，刚从字节出来，想去新加坡融一轮pre-seed，美元基金，但不知道怎么跟投资人讲我这个事，现在就是能生成15秒的短视频，质量还行但没什么特别的壁垒",
+    "should_trigger": true
+  },
+  {
+    "id": 2,
+    "query": "帮我看看我们现在的pitch deck叙事有没有问题，我们跟投资人说的是'we are building the next generation decentralized compute network for AI inference'，但上次见了3个VC都没过",
+    "should_trigger": true
+  },
+  {
+    "id": 3,
+    "query": "我想了解一下创业公司怎么讲故事，我是技术背景完全不懂这些，听说叙事很重要但不知道从哪开始学",
+    "should_trigger": true
+  },
+  {
+    "id": 4,
+    "query": "我们做了一个面向东南亚的crypto钱包，现在MAU 8万，准备去找Paradigm和a16z crypto聊，你觉得我应该怎么包装这个方向？目前的定位是'multi-chain wallet for emerging markets'感觉太平了",
+    "should_trigger": true
+  },
+  {
+    "id": 5,
+    "query": "之前做了个小工具帮餐饮店管库存的，现在月收入3万，想融资扩大但不确定VC会不会看这种项目，我的故事应该怎么讲？还是说这个不适合融资？",
+    "should_trigger": true
+  },
+  {
+    "id": 6,
+    "query": "我现在的narrative是'AI-powered legal research assistant'，但我感觉投资人听了都没啥反应，是不是这个叙事不够sexy？怎么升级一下让它听起来更有想象空间",
+    "should_trigger": true
+  },
+  {
+    "id": 7,
+    "query": "准备下个月去YC demo day，需要把我们的story重新打磨一下，现在做的是帮企业做AI客服的，ARR 200万美金，但总觉得'AI customer service'这个故事撑不起一个大公司",
+    "should_trigger": true
+  },
+  {
+    "id": 8,
+    "query": "我co-founder觉得我们应该讲'we are the Stripe for AI payments'，但我觉得这个类比不太对，AI payments这个赛道到底有没有人在投？帮我分析下怎么定位比较好",
+    "should_trigger": true
+  },
+  {
+    "id": 9,
+    "query": "我是做robotics的，之前在Boston Dynamics待过，现在想出来做warehouse automation，但我不知道现在融资的话应该讲robotics的故事还是AI的故事还是supply chain的故事，哪个叙事当前最有资本流动性",
+    "should_trigger": true
+  },
+  {
+    "id": 10,
+    "query": "帮我写一个创业计划书，我想做一个宠物社交APP，用户可以分享宠物照片和找附近的宠物医院",
+    "should_trigger": false
+  },
+  {
+    "id": 11,
+    "query": "帮我做个竞品分析，对比一下Notion、Confluence和飞书文档各自的优劣势，我们老板下周要看",
+    "should_trigger": false
+  },
+  {
+    "id": 12,
+    "query": "我想了解一下VC的投资流程是怎样的，从TS到close大概需要多久，有哪些尽调环节",
+    "should_trigger": false
+  },
+  {
+    "id": 13,
+    "query": "帮我写一篇关于AI行业2026年趋势的分析文章，大概3000字，要有数据支撑",
+    "should_trigger": false
+  },
+  {
+    "id": 14,
+    "query": "我在准备一个技术分享的PPT，主题是Large Language Model的RAG架构演进，帮我列个大纲",
+    "should_trigger": false
+  },
+  {
+    "id": 15,
+    "query": "帮我算一下如果我们每月增长15%，现在ARR是100万美金，12个月后ARR能到多少？顺便画个增长曲线图",
+    "should_trigger": false
+  },
+  {
+    "id": 16,
+    "query": "我想创业但不知道做什么方向好，你能帮我分析一下现在什么赛道比较火吗",
+    "should_trigger": false
+  },
+  {
+    "id": 17,
+    "query": "帮我把这个英文的pitch deck翻译成中文，保持专业感，不要太生硬",
+    "should_trigger": false
+  },
+  {
+    "id": 18,
+    "query": "我们公司要做年终复盘，帮我写一个叙事框架，把今年的业务增长、团队扩张、产品迭代串成一个有说服力的story给CEO看",
+    "should_trigger": false
+  },
+  {
+    "id": 19,
+    "query": "最近Anthropic又融了一大笔钱，你觉得AI大模型这个赛道还有创业机会吗？小公司还能活吗",
+    "should_trigger": false
+  },
+  {
+    "id": 20,
+    "query": "帮我设计一个token经济模型，我们的Web3游戏需要一个play-to-earn的激励机制，要考虑通缩和流动性",
+    "should_trigger": false
+  }
+]
